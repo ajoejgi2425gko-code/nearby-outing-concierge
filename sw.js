@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nearby-outing-concierge-v4-0-audit1';
+const CACHE_NAME = 'nearby-outing-concierge-v4-0-audit1-guide1';
 const CORE_ASSETS = ['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./outing.js','./guide.png'];
 const scope = self.registration.scope;
 const assets = new Set(CORE_ASSETS.map(path => new URL(path, scope).href));
